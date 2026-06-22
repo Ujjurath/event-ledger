@@ -16,10 +16,10 @@ public class Transaction implements Serializable {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false, unique = true)
+    @Column(name = "event_id", nullable = false, unique = true)
     private String eventId;
 
-    @Column(nullable = false)
+    @Column(name = "account_id", nullable = false)
     private String accountId;
 
     @Column(nullable = false)

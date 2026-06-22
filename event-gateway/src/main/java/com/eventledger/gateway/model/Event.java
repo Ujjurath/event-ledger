@@ -17,10 +17,10 @@ public class Event implements Serializable {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false, unique = true)
+    @Column(name = "event_id", nullable = false, unique = true)
     private String eventId;
 
-    @Column(nullable = false)
+    @Column(name = "account_id", nullable = false)
     private String accountId;
 
     @Column(nullable = false)
@@ -33,7 +33,7 @@ public class Event implements Serializable {
     @Column(nullable = false)
     private String currency;
 
-    @Column(nullable = false)
+    @Column(name = "event_timestamp", nullable = false)
     private Instant eventTimestamp;
 
     @Column(nullable = false)
