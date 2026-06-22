@@ -1,8 +1,5 @@
 package com.eventledger.gateway.tracing;
 
-import io.opentelemetry.api.trace.Span;
-import io.opentelemetry.api.trace.Tracer;
-import io.opentelemetry.context.Context;
 import org.slf4j.MDC;
 import org.springframework.stereotype.Component;
 import java.util.UUID;
